@@ -1,0 +1,10 @@
+{
+  "description": "Comparte una tarjeta digital elegante de Ruta N con foto, nombre, cargo y enlaces de correo y LinkedIn, lista para presentar en eventos mediante NFC.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
