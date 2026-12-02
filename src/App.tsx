@@ -61,7 +61,7 @@ export default function App() {
           </div>
 
           <h1>Juan Esteban Hincapié Rivera</h1>
-          <p className="role">ERCO Energy</p>
+          <p className="role pt-[0px]">ERCO Energy</p>
           <p className="statement">Startup TOP 5 de Medellín Next 2026.</p>
 
           <div className="main-actions">

@@ -1,32 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
-
-@font-face {
-  font-family: 'Inter:Extra Bold';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 800;
-}
-
-@font-face {
-  font-family: 'Inter:Medium';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 500;
-}
-
-@font-face {
-  font-family: 'Inter:Regular';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 400;
-}
-
-@font-face {
-  font-family: 'Inter:Semi Bold';
-  src: url('https://static.figma.com/font/Inter_1') format('woff2');
-  font-style: normal;
-  font-weight: 600;
-}
 
 @layer base {
   :root {
@@ -68,6 +41,7 @@
   max-height: 100dvh;
   overflow: hidden;
   background: #ffffff;
+  font-family: 'Source Sans Pro', sans-serif;
 }
 
 .hero {
@@ -85,7 +59,9 @@
   height: 100%;
   display: block;
   object-fit: cover;
+  object-position: center 58%;
   pointer-events: none;
+  transform: scale(1.18);
 }
 
 .hero-video::-webkit-media-controls,
@@ -148,7 +124,7 @@
   width: 86.977%;
   margin: 0;
   color: #141414;
-  font-family: 'Inter:Extra Bold', sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
   font-size: 7.442cqw;
   font-style: normal;
   font-weight: 800;
@@ -169,12 +145,12 @@
 }
 
 .role {
-  top: 33.195%;
+  top: 30.7%;
   height: 7.261%;
   padding-top: 2.791cqw;
   color: #3a3a3a;
-  font-family: 'Inter:Medium', sans-serif;
-  font-size: 4.419cqw;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 5.116cqw;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
@@ -183,11 +159,11 @@
 }
 
 .statement {
-  top: 40.456%;
+  top: 37%;
   height: 6.224%;
   padding-top: 2.791cqw;
   color: #8a8a8a;
-  font-family: 'Inter:Regular', sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
   font-size: 3.488cqw;
   font-style: normal;
   font-weight: 400;
@@ -217,7 +193,7 @@
   justify-content: center;
   border: 0;
   border-radius: 6.744cqw;
-  font-family: 'Inter:Semi Bold', sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
   font-size: 3.953cqw;
   font-style: normal;
   font-weight: 600;
@@ -247,11 +223,11 @@
 }
 
 .more-copy {
-  top: 64.523%;
+  top: 66.6%;
   height: 7.469%;
   padding-top: 4.651cqw;
   color: #8a8a8a;
-  font-family: 'Inter:Regular', sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
   font-size: 3.023cqw;
   font-style: normal;
   font-weight: 400;
@@ -262,7 +238,7 @@
 
 .more-copy a {
   color: #141414;
-  font-family: 'Inter:Semi Bold', sans-serif;
+  font-family: 'Source Sans Pro', sans-serif;
   font-weight: 600;
   text-decoration: none;
 }
