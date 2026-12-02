@@ -59,9 +59,8 @@
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 58%;
+  object-position: 45% center;
   pointer-events: none;
-  transform: scale(1.18);
 }
 
 .hero-video::-webkit-media-controls,
@@ -147,15 +146,19 @@
 .role {
   top: 30.7%;
   height: 7.261%;
-  padding-top: 2.791cqw;
+  padding: 0;
   color: #3a3a3a;
   font-family: 'Source Sans Pro', sans-serif;
-  font-size: 5.116cqw;
+  font-size: 6.047cqw;
   font-style: normal;
   font-weight: 500;
   line-height: normal;
   letter-spacing: -0.14cqw;
   white-space: nowrap;
+}
+
+.fg-inline-bold {
+  font-weight: 700;
 }
 
 .statement {

@@ -14,12 +14,18 @@ export default function App() {
 
     video.addEventListener('loadeddata', play)
     video.addEventListener('canplay', play)
+    video.addEventListener('ended', play)
+    video.addEventListener('pause', play)
+    video.addEventListener('stalled', play)
     document.addEventListener('visibilitychange', play)
     window.addEventListener('pointerdown', play, { once: true })
 
     return () => {
       video.removeEventListener('loadeddata', play)
       video.removeEventListener('canplay', play)
+      video.removeEventListener('ended', play)
+      video.removeEventListener('pause', play)
+      video.removeEventListener('stalled', play)
       document.removeEventListener('visibilitychange', play)
       window.removeEventListener('pointerdown', play)
     }
@@ -61,7 +67,9 @@ export default function App() {
           </div>
 
           <h1>Juan Esteban Hincapié Rivera</h1>
-          <p className="role pt-[0px]">ERCO Energy</p>
+          <p className="role pt-[0px]">
+            <span className="fg-inline-bold">ERCO Energy</span>
+          </p>
           <p className="statement">Startup TOP 5 de Medellín Next 2026.</p>
 
           <div className="main-actions">
